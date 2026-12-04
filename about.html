@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Ludun Group</title>
+<meta name="description" content="Ludun Group: from a button workshop in 2000 to an accessories group with factories in China and Egypt.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ludun Group">
+<meta property="og:title" content="About · Ludun Group">
+<meta property="og:description" content="Ludun Group: from a button workshop in 2000 to an accessories group with factories in China and Egypt.">
+<meta property="og:image" content="https://www.lu-dun.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=22">
+<link rel="icon" href="assets/img/ludun-mark.png">
+<style>
+.about-hero h1 { font-size: clamp(44px, 6.6vw, 100px); max-width: 15ch; }
+.about-wide { margin-top: clamp(40px, 6vw, 80px); aspect-ratio: 21/9; }
+.story-grid { display: grid; grid-template-columns: 320px 1fr; gap: clamp(40px, 7vw, 120px); align-items: start; }
+.story-grid .ph { aspect-ratio: 3/4; }
+.story-copy h2 { margin-bottom: 32px; max-width: 20ch; }
+.story-copy p { max-width: 64ch; color: var(--ink-2); margin-bottom: 18px; }
+.story-copy p:first-of-type { font-size: 20px; color: var(--ink); line-height: 1.55; }
+.tl { border-top: 1px solid var(--line); }
+.tl-row { display: grid; grid-template-columns: 200px 1fr 1.2fr; gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.tl-year { font-size: clamp(28px, 2.6vw, 40px); font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tl-row.next .tl-year { color: var(--gold-ink); }
+.tl-title { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+.tl-desc { color: var(--ink-3); font-size: 16px; max-width: 54ch; }
+.tl-src { display: block; font-size: 12.5px; color: var(--ink-3); opacity: .8; margin-top: 6px; }
+.values { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.value { border-top: 2px solid var(--ink); padding-top: 22px; }
+.value h3 { font-size: 22px; margin-bottom: 12px; }
+.value p { color: var(--ink-2); font-size: 15.5px; }
+.struct { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; position: relative; }
+.struct-top { grid-column: 1 / -1; background: var(--green); color: #fff; border-radius: var(--r); padding: 28px 32px; display: flex; align-items: center; gap: 22px; }
+.struct-top img { width: 64px; border-radius: 3px; }
+.struct-top b { font-size: 24px; display: block; letter-spacing: -0.01em; }
+.struct-top span { color: #b3c3ba; font-size: 14.5px; }
+.struct-co { background: var(--white); border-radius: var(--r); padding: 28px 32px; border-top: 4px solid var(--green); }
+.struct-co.vk { border-color: var(--gold); background: var(--sand); }
+.struct-co small { font-size: 13px; color: var(--ink-3); display: block; margin-bottom: 10px; }
+.struct-co b { font-size: 22px; display: block; margin-bottom: 8px; letter-spacing: -0.01em; }
+.struct-co p { font-size: 15px; color: var(--ink-2); }
+.people { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.person { background: var(--white); border-radius: var(--r); padding: 26px 26px 28px; display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; align-content: start; }
+.person .ini { font-size: 46px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; color: var(--gold-ink); padding-bottom: 40px; }
+.person .role { font-size: 13px; font-weight: 600; color: var(--ink-3); padding-top: 16px; border-top: 1px solid var(--line-2); margin-bottom: 6px; }
+.person b { font-size: 19px; letter-spacing: -0.01em; line-height: 1.3; }
+.person .alt { font-size: 14px; color: var(--ink-3); margin-top: 2px; }
+@media (max-width: 1000px) {
+  .story-grid { grid-template-columns: 1fr; }
+  .story-grid .ph { aspect-ratio: 16/10; }
+  .values, .people { grid-template-columns: 1fr 1fr; }
+  .person:first-child { grid-column: 1 / -1; }
+  .tl-row { grid-template-columns: 150px 1fr; }
+  .tl-year { font-size: 26px; }
+  .tl-desc { grid-column: 2; }
+}
+@media (max-width: 560px) {
+  .values, .struct { grid-template-columns: 1fr; }
+  .people { gap: 12px; }
+  .person { padding: 20px 18px 22px; }
+  .person .ini { font-size: 36px; padding-bottom: 28px; }
+  .person b { font-size: 16.5px; }
+  .tl-row { grid-template-columns: 1fr; gap: 8px; }
+  .tl-desc { grid-column: 1; }
+  .about-wide { aspect-ratio: 4/3; }
+}
+.habits { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+.habits > div { padding: 28px 26px 0 0; }
+.habits > div + div { padding-left: 26px; border-left: 1px solid var(--line); }
+.habits .hn { font-size: 13px; font-weight: 600; color: var(--gold); letter-spacing: .06em; }
+.habits h3 { font-size: clamp(22px, 2vw, 28px); letter-spacing: -0.02em; margin: 10px 0 12px; }
+.habits p { font-size: 15px; color: var(--ink-3); }
+.habits .hnote { display: block; margin-top: 10px; font-size: 12.5px; color: var(--ink-3); }
+.esg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.esg-col { border-top: 1px solid rgba(255,255,255,.25); padding-top: 22px; }
+.esg-col .en { font-size: 13px; color: #a9b8b0; font-weight: 600; letter-spacing: .04em; }
+.esg-col h3 { font-size: 22px; margin: 8px 0 18px; letter-spacing: -0.015em; }
+.esg-col ul { list-style: none; margin: 0; padding: 0; }
+.esg-col li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.12); font-size: 15px; color: #cfd8d2; }
+.esg-col li b { font-size: 20px; font-weight: 600; color: #fff; letter-spacing: -0.01em; text-align: right; }
+.esg > * { min-width: 0; }  /* long values (GRS) wrap instead of pushing the column off small screens */
+.esg-col li b small { font-size: 12px; color: #a9b8b0; font-weight: 500; }
+@media (max-width: 1020px) { .habits { grid-template-columns: 1fr 1fr; row-gap: 32px; } .habits > div:nth-child(3) { padding-left: 0; border-left: 0; } .esg { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 560px) { .habits { grid-template-columns: 1fr; } .habits > div { padding: 22px 0 0 !important; border-left: 0 !important; } }
+</style>
+</head>
+<body data-page="about">
+<main>
+
+<section class="page-hero about-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html" data-zh="首页">Home</a><span>/</span><span data-zh="关于集团">About</span></div>
+    <h1 class="rv" data-zh="二十五年，<br>只做服装辅料。">Twenty-five years of making garment trims.</h1>
+    <p class="lead rv" data-zh="陆盾集团是一家服装辅料制造集团。我们制造衣服上那些不显眼、却决定成衣品质的小部件：纽扣、绳带、织带、商标和五金。从2000年的一间纽扣作坊开始，到今天在中国和埃及两地布局生产。">Ludun Group manufactures garment accessories: the small parts that hold a garment together and carry its brand. Buttons, cords, tapes, labels and hardware. We started as a button workshop in 2000 and now produce in China, with a second plant underway in Egypt.</p>
+    <div class="ph about-wide rv"><img src="assets/img/f-braiding-hall.jpg" alt="Cord braiding hall at Kaidun, Jiashan"></div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap story-grid">
+    <div class="rv">
+      <span class="kicker" data-zh="缘起">Where we started</span>
+      <div class="ph"><img loading="lazy" src="assets/img/p-resin-blanks.jpg" alt="Resin button blanks at Kaidun, Jiashan"></div>
+      <p class="cap" data-zh="凯盾树脂纽扣车间的扣坯">Resin button blanks, Kaidun</p>
+    </div>
+    <div class="story-copy rv">
+      <h2 class="h2" data-zh="从一颗纽扣，到一整套辅料。">From one button to the whole trim list.</h2>
+      <p data-zh="2000年，公司创立于中国纽扣产业集聚区，创业团队6人，以纽扣为主营产品。">The company was founded in 2000 in China's leading button-making region, with a team of six and a single product line: buttons.</p>
+      <p data-zh="公司的发展始终跟随客户需求。采购纽扣的品牌同时需要抽绳、织带与商标，我们由此逐步扩建织带、编织、印刷、注塑与金属冲压车间，并配套模具、电镀、喷漆与染色工序。工厂先后完成两轮自动化升级，2022年嘉善凯盾迁入西塘现厂区。">Our growth has followed customer demand. Brands sourcing our buttons also required drawcords, tapes and labels, and we expanded workshop by workshop into weaving, braiding, printing, injection moulding and metal stamping, supported by in-house mould, plating, spraying and dyeing shops. The factory has completed two rounds of automation, and in 2022 Kaidun relocated to its current site in Xitang, Jiashan.</p>
+      <p data-zh="今天，凯盾为国际运动、快时尚和零售品牌提供OEM与ODM服务。下一步是埃及维斯凯：在苏伊士运河经济区建设一体化辅料工厂，便于北非、欧洲与中东的服装企业就近采购。">Today Kaidun supplies international sportswear, fashion and retail brands on both OEM and ODM terms. The next step is VISKAI: an integrated trims plant in Egypt's Suez Canal Economic Zone, enabling garment manufacturers in North Africa, Europe and the Middle East to source locally.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kicker" data-zh="历程">Milestones</span><h2 class="h2" data-zh="发展历程。">Our development.</h2></div></div>
+    <div class="tl rv">
+      <div class="tl-row"><div class="tl-year">2000</div><div class="tl-title" data-zh="纽扣作坊创立">Founded as a button workshop</div><div class="tl-desc" data-zh="创业团队6人，以纽扣起步。">Founded with a team of six, producing buttons.</div></div>
+      <div class="tl-row"><div class="tl-year">2010</div><div class="tl-title" data-zh="嘉善凯盾注册成立">Jiashan Kaidun registered</div><div class="tl-desc" data-zh="嘉善凯盾服饰有限公司注册，品类扩展到绳带、织带、商标与五金。">Jiashan Kaidun Garments Co., Ltd. is registered as the range grows into cords, tapes, labels and hardware.</div></div>
+      <div class="tl-row"><div class="tl-year">2022</div><div class="tl-title" data-zh="迁入西塘新厂区">New site in Xitang</div><div class="tl-desc" data-zh="搬入嘉善西塘开元路现址，七个车间集中在一个厂区。">The move to Kaiyuan Road, Xitang brings all seven workshops onto one site.</div></div>
+      <div class="tl-row"><div class="tl-year">2024–25</div><div class="tl-title" data-zh="认证与审核">Audits and certificates</div><div class="tl-desc" data-zh="完成GRS、FSC产销监管链、Intertek TQP与amfori BSCI社会责任审核。">GRS scope certificate, FSC chain of custody, Intertek TQP award and amfori BSCI social audit.</div></div>
+      <div class="tl-row"><div class="tl-year">2026</div><div class="tl-title" data-zh="启动埃及维斯凯项目">VISKAI Egypt launched</div><div class="tl-desc" data-zh="在苏伊士运河经济区西坎塔拉园区规划一体化辅料工厂。">An integrated accessories plant is planned in West Qantara, Suez Canal Economic Zone.</div></div>
+      <div class="tl-row next"><div class="tl-year" data-zh="下一步">Next</div><div class="tl-title" data-zh="维斯凯一期">VISKAI Phase I</div><div class="tl-desc" data-zh="染纱、缝纫线、织带、绳带和塑料配件车间建设与试产。">Yarn dyeing, sewing thread, tapes, cords and plastic hardware workshops built and brought into trial production.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kicker" data-zh="做事方式">How we work</span><h2 class="h2" data-zh="自2000年以来，<br>始终坚持的四项原则。">Four principles we have upheld since 2000.</h2></div></div>
+    <div class="habits rv">
+      <div><span class="hn">01</span><h3 data-zh="层层检验，全程把关。">Checked at every stage.</h3><p data-zh="原料入库前先检验，首件确认后才开始批量生产，生产中按量规持续抽检，出货前对照技术包做全尺寸审核。公差控制在±0.1毫米以内。">Materials are inspected before they enter stock. Bulk starts only after the first piece is approved, gauge checks run throughout production, and every batch ends with a full-dimension audit against the tech pack. Tolerance: ±0.1 mm.</p></div>
+      <div><span class="hn">02</span><h3 data-zh="自主生产。">In-house production.</h3><p data-zh="我们不外包。每一颗纽扣、每一张商标、每一条织带，均由陆盾集团员工在自有车间完成最后一道工序后出货。">We do not subcontract. Every button, label and ribbon is finished by Ludun Group employees in our own facilities before it ships.</p></div>
+      <div><span class="hn">03</span><h3 data-zh="小批量同样重视。">Accessible minimums.</h3><p data-zh="起订量2000件起，在行业内门槛较低。我们对新兴品牌与成熟品牌一视同仁。">Our MOQ starts at 2,000 pieces, a low threshold for the industry. Emerging labels receive the same care and attention as established brands.</p><small class="hnote" data-zh="* 具体起订量按款式而定。">* Exact MOQ depends on the style.</small></div>
+      <div><span class="hn">04</span><h3 data-zh="不走捷径。">No shortcuts.</h3><p data-zh="我们仍用手控车床加工果壳扣，仍在开放槽中染制天然牛角。工艺耗时更长，但成品品质更佳。">We still cut corozo on hand-guided lathes and dye natural horn in open tanks. These methods take longer, but they deliver a better button.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-green on-dark" id="sustainability">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker" data-zh="可持续发展">Sustainability</span><h2 class="h2" data-zh="可持续，说清楚。">Sustainability, stated plainly.</h2></div>
+      <p class="lead" data-zh="我们以经审核的数据说话，而非笼统表述。ESG工作经第三方验证，覆盖整个集团，并每年在《陆盾影响力简报》中披露。">We report audited data rather than general claims. Our ESG work is verified by third parties, scoped across the whole group, and disclosed annually in the Ludun Impact Brief.</p>
+    </div>
+    <div class="esg rv">
+      <div class="esg-col">
+        <span class="en" data-zh="01 / 环境">01 / Environment</span><h3 data-zh="减少资源消耗与废弃物。">Reducing resource use and waste.</h3>
+        <ul>
+          <li><span data-zh="可再生能源">Renewable energy</span><b>62% <small>/ 2025</small></b></li>
+          <li><span data-zh="水循环利用">Water recycled</span><b>84%</b></li>
+          <li><span data-zh="填埋废弃物">Waste to landfill</span><b>&lt; 3%</b></li>
+          <li><span data-zh="范围1+2减排（较2019）">Scope 1+2 cut vs 2019</span><b>−48%</b></li>
+          <li><span data-zh="含再生材料的品类">Recycled-content SKUs</span><b>38 / 60</b></li>
+        </ul>
+      </div>
+      <div class="esg-col">
+        <span class="en" data-zh="02 / 员工">02 / People</span><h3 data-zh="公平、安全的工作环境。">Fair and safe workplaces.</h3>
+        <ul>
+          <li><span data-zh="工资中位数高于当地">Median wage vs regional</span><b>+41%</b></li>
+          <li><span data-zh="员工平均司龄">Average employee tenure</span><b data-zh="8.2 年">8.2 yr</b></li>
+          <li><span data-zh="女性员工占比">Women in workforce</span><b>58%</b></li>
+          <li><span data-zh="人均年培训">Training per person / yr</span><b data-zh="48 小时">48 h</b></li>
+        </ul>
+      </div>
+      <div class="esg-col">
+        <span class="en" data-zh="03 / 材料">03 / Materials</span><h3 data-zh="优选原料。">Preferred materials.</h3>
+        <ul>
+          <li><span>GRS</span><b data-zh="指定再生ABS / PET纽扣">Named recycled ABS / PET buttons</b></li>
+          <li><span>OEKO-TEX</span><b data-zh="一类">Class I</b></li>
+          <li><span>FSC</span><b data-zh="纸质吊牌">Paper tags</b></li>
+          <li><span>LWG</span><b data-zh="金级，皮革">Gold, leather</b></li>
+          <li><span data-zh="无氟（PFC-free）整理">PFC-free finishes</span><b>100%</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-paper2">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="kicker" data-zh="集团架构">Group structure</span><h2 class="h2" data-zh="两家公司，各有分工。">Two companies, clear roles.</h2></div>
+      <p class="lead" data-zh="凯盾是当下的生产与开发中心；维斯凯是面向北非、欧洲与中东的区域工厂。客户只需对接一个集团团队。">Kaidun is today's production and development centre. VISKAI will be the regional plant for North Africa, Europe and the Middle East. Customers work with a single group team.</p>
+    </div>
+    <div class="struct rv">
+      <div class="struct-top"><img loading="lazy" src="assets/img/ludun-logo.png" alt="Ludun logo"><div><b data-zh="陆盾集团">Ludun Group</b><span data-zh="品牌、开发标准、品质体系与客户团队">Brand, development standards, quality system and account team</span></div></div>
+      <a class="struct-co" href="kaidun.html"><small data-zh="工厂 01 · 中国浙江">Factory 01 · Zhejiang, China</small><b data-zh="嘉善凯盾服饰有限公司">Jiashan Kaidun Garments Co., Ltd.</b><p data-zh="全品类生产，七个车间，OEM/ODM。">Full range in production, seven workshops, OEM / ODM.</p></a>
+      <a class="struct-co vk" href="viskai.html"><small data-zh="工厂 02 · 埃及苏伊士运河经济区">Factory 02 · SCZone, Egypt</small><b data-zh="维斯凯服装辅料（埃及）有限责任公司">Viskai Garment Accessories Egypt LLC</b><p data-zh="分三期建设，一期为纺织类辅料。">Being built in three phases, starting with textile trims.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-paper2">
+  <div class="wrap">
+    <div class="head rv"><div><span class="kicker" data-zh="管理团队">Leadership</span><h2 class="h2" data-zh="集团管理层。">Leadership team.</h2></div></div>
+    <div class="people rv">
+      <div class="person"><span class="ini" aria-hidden="true">LJ</span><span class="role" data-zh="董事长">Chairman</span><b data-zh="陆建伟">Lu Jianwei</b><span class="alt" data-zh="Lu Jianwei">陆建伟</span></div>
+      <div class="person"><span class="ini" aria-hidden="true">QG</span><span class="role" data-zh="董事长">Chairman</span><b data-zh="秦国良">Qin Guoliang</b><span class="alt" data-zh="Qin Guoliang">秦国良</span></div>
+      <div class="person"><span class="ini" aria-hidden="true">ZJ</span><span class="role" data-zh="总经理">General Manager</span><b data-zh="卓静娟">Zhuo Jingjuan</b><span class="alt" data-zh="Zhuo Jingjuan">卓静娟</span></div>
+      <div class="person"><span class="ini" aria-hidden="true">CC</span><span class="role" data-zh="销售部经理">Head of Sales</span><b>Chloe Chun</b></div>
+      <div class="person"><span class="ini" aria-hidden="true">ML</span><span class="role" data-zh="供应链部经理">Head of Supply Chain</span><b>Michael Lu</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2 data-zh="欢迎来厂参观。">Visit our factory.</h2>
+      <p data-zh="欢迎客户与审核方莅临嘉善工厂，也可预约视频远程看厂。">We welcome buyers and auditors at our Jiashan site. Virtual factory tours by video call can also be arranged.</p>
+      <a class="btn gold" href="contact.html"><span data-zh="预约参观">Arrange a visit</span> <span class="arr">→</span></a>
+    </div>
+    <div class="cta-contact">
+      <a href="mailto:jana@lu-dun.com"><span data-zh="邮箱">Email</span>jana@lu-dun.com</a>
+      <a href="tel:+8657384466850"><span data-zh="电话">Phone</span>+86 573 8446 6850</a>
+      <div><span data-zh="地址">Address</span><span data-zh="浙江嘉善西塘镇开元路155号" style="color:#fff;font-size:16px;text-align:right">155 Kaiyuan Rd, Xitang, Jiashan</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<script src="assets/site.js?v=22"></script>
+</body>
+</html>

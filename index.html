@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludun Group · Garment trims & accessories manufacturer · China & Egypt</title>
+<meta name="description" content="Garment trims manufacturer since 2000: buttons, cords, tapes, labels and hardware for apparel brands. Two hubs: Kaidun in Jiashan, China and VISKAI in Egypt.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ludun Group">
+<meta property="og:title" content="Ludun Group · Garment trims & accessories manufacturer · China & Egypt">
+<meta property="og:description" content="Garment trims manufacturer since 2000: buttons, cords, tapes, labels and hardware for apparel brands. Two hubs: Kaidun in Jiashan, China and VISKAI in Egypt.">
+<meta property="og:image" content="https://www.lu-dun.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=22">
+<link rel="icon" href="assets/img/ludun-mark.png">
+<style>
+/* hero: 25-second film. LUDUN title and logo are burned into the centre of the video,
+   so our copy stays in the lower-left and the overlay only darkens that corner. */
+.hero-film .hero-media::after { background: linear-gradient(90deg, rgba(8,14,11,.78) 0%, rgba(8,14,11,.45) 30%, rgba(8,14,11,0) 52%), linear-gradient(180deg, rgba(8,14,11,.5) 0%, rgba(8,14,11,0) 22%, rgba(8,14,11,0) 60%, rgba(8,14,11,.6) 100%); }
+.hero-copy { max-width: min(500px, 38vw); }
+.hero-film h1 { font-size: clamp(30px, 2.9vw, 44px); font-weight: 500; letter-spacing: -0.03em; line-height: 1.08; margin-bottom: 18px; max-width: none; }
+html[lang="zh"] .hero-film h1 { letter-spacing: 0; line-height: 1.3; }
+.hero-film .lead { font-size: clamp(15px, 1.1vw, 17px); margin-bottom: 26px; }
+.hero-film .btn { height: 46px; }
+@media (max-width: 820px) {
+  /* phones: show the whole 16:9 film (so LUDUN is not cropped) with the text underneath */
+  .hero-film { display: block; min-height: 0; background: var(--green); }
+  .hero-film .hero-media { position: relative; inset: auto; aspect-ratio: 16 / 9; margin-top: var(--nav-h); }
+  .hero-film .hero-media::after { display: none; }
+  .hero-film .wrap { padding-top: 28px; padding-bottom: 40px; }
+  .hero-copy { max-width: none; }
+  .hero-film h1 { font-size: 30px; }
+}
+body.has-hero .site-header:not(.scrolled) { text-shadow: 0 1px 12px rgba(0,0,0,.35); }
+@media (max-width: 820px) { body.has-hero .site-header:not(.scrolled) { background: var(--green); text-shadow: none; } }
+
+/* film */
+.film { background: #050605; color: #fff; padding: var(--section) 0; }
+.film .num { color: rgba(255,255,255,.55); }
+.film .lead { color: rgba(255,255,255,.72); }
+/* the film is letterboxed inside 16:9 (picture about 2.23:1); size the player to the picture so the black bars are cropped away */
+.player { position: relative; margin-top: clamp(28px, 4vw, 48px); border-radius: var(--r); overflow: hidden; background: #000; aspect-ratio: 2.25 / 1; }
+.player video { width: 100%; height: 100%; display: block; background: #000; object-fit: cover; object-position: 50% 50.5%; }
+.player video:fullscreen { object-fit: contain; }
+.player .play { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: #fff; background: linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.45)); cursor: pointer; border: 0; width: 100%; font: inherit; }
+.player .play i { width: clamp(64px, 7vw, 96px); height: clamp(64px, 7vw, 96px); border-radius: 50%; background: var(--gold); display: grid; place-items: center; transition: transform .3s var(--ease); }
+.player .play i::before { content: ""; border-left: 22px solid #1d1608; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 6px; }
+.player .play:hover i { transform: scale(1.06); }
+.player .play span { font-size: 15px; font-weight: 600; letter-spacing: .02em; }
+.player.on .play { display: none; }
+.film-meta { display: flex; gap: 10px 28px; flex-wrap: wrap; margin-top: 18px; font-size: 14px; color: rgba(255,255,255,.6); }
+.hero-tag { display: inline-flex; gap: 10px; align-items: center; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.8); margin-bottom: 22px; }
+.hero-tag::before { content: ""; width: 22px; height: 2px; background: var(--gold); }
+
+/* key figures */
+
+/* section numbers, as in the first site */
+.num { font-size: 13px; font-weight: 600; letter-spacing: .08em; color: var(--ink-3); margin-bottom: 18px; display: block; }
+.num i { font-style: normal; color: var(--gold); }
+
+/* companies */
+.co-card .ph { aspect-ratio: 16/9; }
+.co-card .status { align-self: flex-start; }
+.co-card .go { font-weight: 600; font-size: 15px; display: inline-flex; gap: 8px; }
+.co-card:hover .go .arr { transform: translateX(4px); }
+.co-card .go .arr { transition: transform .25s var(--ease); }
+
+/* capabilities */
+.caps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.capc .ph { aspect-ratio: 4/3; margin-bottom: 18px; }
+.capc .n { font-size: 13px; color: var(--gold); font-weight: 600; letter-spacing: .06em; }
+.capc h3 { font-size: 19px; margin: 6px 0 8px; letter-spacing: -0.01em; }
+.capc p { font-size: 15px; color: var(--ink-3); }
+.makes { margin-top: clamp(40px, 5vw, 64px); padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between; }
+.makes ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; align-items: center; }
+.makes li a { display: inline-block; padding: 9px 15px; border-radius: 30px; background: var(--white); font-size: 14.5px; font-weight: 500; transition: background .2s; }
+.makes li a:hover { background: var(--line); }
+.makes .lbl { font-size: 14px; color: var(--ink-3); margin-right: 6px; }
+
+/* certificates */
+.cert5 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.cert5 > div { background: var(--white); padding: 28px 24px 26px; display: flex; flex-direction: column; gap: 6px; min-height: 190px; }
+.cert5 .mk { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.cert5 .what { font-size: 14px; color: var(--ink-2); }
+.cert5 .scope { font-size: 13px; color: var(--ink-3); margin-top: auto; line-height: 1.45; }
+.cert-foot { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: 22px; align-items: center; }
+
+/* world map */
+.world { background: #060708; color: #fff; padding: var(--section) 0 clamp(48px, 6vw, 88px); overflow: hidden; }
+.world .num { color: rgba(255,255,255,.55); }
+.world .lead { color: rgba(255,255,255,.72); }
+.wmap { position: relative; margin: clamp(28px, 4vw, 48px) auto 0; max-width: 1500px; --cn: #4cc98b; --eg: #f0b450; --mk: #f3e6c8; }
+.wmap img { width: 100%; display: block; mask-image: radial-gradient(ellipse 78% 74% at 50% 50%, #000 62%, transparent 100%); -webkit-mask-image: radial-gradient(ellipse 78% 74% at 50% 50%, #000 62%, transparent 100%); }
+/* routes: each draws out from its factory, then a light keeps travelling along it */
+.routes { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; }
+.routes path { fill: none; stroke-linecap: round; }
+.routes .r, .routes .link { stroke-width: 2.4; stroke-dasharray: 1 1; stroke-dashoffset: 1; opacity: .75; }
+.routes .link { stroke: url(#hublink); stroke-width: 3.2; opacity: .9; }
+.routes .cn { stroke: var(--cn); }
+.routes .eg { stroke: var(--eg); }
+.routes .p { stroke-width: 5; stroke-dasharray: .07 1.5; stroke-dashoffset: .07; opacity: 0; }
+.wmap.in .routes .r, .wmap.in .routes .link { animation: draw 1.5s var(--ease) var(--d) forwards; }
+.wmap.in .routes .p { animation: travel var(--t) linear var(--d) infinite; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes travel { 0% { stroke-dashoffset: .07; opacity: 1; } 100% { stroke-dashoffset: -1; opacity: 1; } }
+/* points */
+.pin { position: absolute; transform: translate(-50%, -50%); }
+.pin i { display: block; position: relative; border-radius: 50%; }
+.pin span { position: absolute; top: 50%; transform: translateY(-50%); white-space: nowrap; font-size: clamp(11px, .95vw, 14px); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #f3e6c8; }
+.pin span small { display: block; font-size: .82em; font-weight: 500; letter-spacing: .03em; color: rgba(255,255,255,.6); text-transform: none; }
+.pin.r span { left: 22px; } .pin.l span { right: 22px; text-align: right; }
+.pin.t span, .pin.b span { left: 50%; transform: translateX(-50%); text-align: center; }
+.pin.t span { top: auto; bottom: 16px; } .pin.b span { top: 18px; }
+.pin.hub { z-index: 3; }
+.pin.hub i { width: 16px; height: 16px; background: var(--c); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 25%, transparent), 0 0 28px 8px color-mix(in srgb, var(--c) 55%, transparent); }
+.pin.hub i::before, .pin.hub i::after { content: ""; position: absolute; inset: -16px; border-radius: 50%; border: 1.5px solid var(--c); animation: ping 2.8s var(--ease) infinite; }
+.pin.hub i::after { animation-delay: 1.4s; }
+.pin.hub.cn { --c: var(--cn); } .pin.hub.eg { --c: var(--eg); }
+.pin.hub small { color: var(--c); }
+.pin.hub.b span { top: 30px; }
+.pin.office { z-index: 2; }
+.pin.office i { width: 11px; height: 11px; border-radius: 2px; background: #fff; transform: rotate(45deg); box-shadow: 0 0 14px 3px rgba(255,255,255,.35); }
+.pin.office span { font-size: clamp(10.5px, .85vw, 13px); }
+.pin.mkt i { width: 7px; height: 7px; background: var(--mk); box-shadow: 0 0 10px 2px rgba(243,230,200,.45); }
+.pin.mkt span { font-size: clamp(9.5px, .72vw, 11.5px); font-weight: 500; letter-spacing: .12em; color: rgba(243,230,200,.7); }
+.pin.mkt.r span { left: 13px; } .pin.mkt.l span { right: 13px; } .pin.mkt.t span { bottom: 10px; } .pin.mkt.b span { top: 10px; }
+.pin.mkt { opacity: 0; transition: opacity .6s var(--ease) var(--d); }
+.wmap.in .pin.mkt { opacity: 1; }
+@keyframes ping { 0% { transform: scale(.35); opacity: 1; } 100% { transform: scale(1.5); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .routes .r, .routes .link { stroke-dashoffset: 0; animation: none !important; }
+  .routes .p { display: none; }
+  .pin.mkt { opacity: 1; transition: none; }
+  .pin.hub i::before, .pin.hub i::after { animation: none; opacity: 0; }
+}
+/* legend */
+.wkey { list-style: none; margin: clamp(18px, 2.5vw, 28px) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; font-size: 13.5px; color: rgba(255,255,255,.7); }
+.wkey li { display: inline-flex; align-items: center; gap: 9px; }
+.wkey li::before { content: ""; width: 10px; height: 10px; border-radius: 50%; }
+.wkey .cn::before { background: #4cc98b; box-shadow: 0 0 8px #4cc98b; }
+.wkey .eg::before { background: #f0b450; box-shadow: 0 0 8px #f0b450; }
+.wkey .of::before { width: 8px; height: 8px; border-radius: 1px; background: #fff; transform: rotate(45deg); }
+.wkey .mk::before { width: 6px; height: 6px; background: #f3e6c8; }
+.places { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(255,255,255,.18); margin-top: clamp(20px, 3vw, 32px); }
+.place { padding: 24px 24px 0 0; display: flex; flex-direction: column; gap: 8px; }
+.place + .place { padding-left: 24px; border-left: 1px solid rgba(255,255,255,.18); }
+.place .code { font-size: 12.5px; letter-spacing: .1em; color: rgba(255,255,255,.5); font-weight: 600; }
+.place b { font-size: 21px; font-weight: 600; letter-spacing: -0.01em; transition: color .2s; }
+.place p { font-size: 14.5px; color: rgba(255,255,255,.65); }
+.place .status { align-self: flex-start; margin-top: auto; }
+.status.office::before { border-radius: 1px; background: var(--ink-3); transform: rotate(45deg) scale(.85); }
+a.place:hover b { color: var(--gold); }
+
+@media (max-width: 1100px) { .pin.mkt span, .pin.office small, .pin.hub small { display: none; } }
+@media (max-width: 1100px) {
+  .caps { grid-template-columns: 1fr 1fr; row-gap: 36px; }
+}
+@media (max-width: 820px) {
+  .places { grid-template-columns: 1fr 1fr; }
+  .place:nth-child(3) { padding-left: 0; border-left: 0; }
+  .place:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.18); margin-top: 24px; }
+  .cert5 { grid-template-columns: 1fr 1fr; }
+  .pin span { font-size: 10px; letter-spacing: .06em; }
+  .pin.hub.b span { top: 22px; }
+  .routes .r, .routes .link { stroke-width: 4; } .routes .p { stroke-width: 8; }
+}
+@media (max-width: 560px) {
+      .caps { gap: 28px 12px; }
+  .capc p { font-size: 13.5px; }
+  .capc h3 { font-size: 16px; }
+  .cert5 > div { min-height: 0; padding: 20px 16px; }
+  .cert5 .mk { font-size: 19px; }
+  .places { grid-template-columns: 1fr; }
+  .place, .place + .place { padding: 22px 0 0; border-left: 0; }
+  .place + .place { border-top: 1px solid rgba(255,255,255,.18); margin-top: 22px; }
+  .pin span { display: none; }
+  .wkey { justify-content: flex-start; gap: 8px 18px; font-size: 12.5px; }
+}
+/* two hubs */
+.co-card .track { font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.co-card .co-facts { grid-template-columns: repeat(4, 1fr); }
+.co-card .ph { position: relative; }
+.ph-note { position: absolute; right: 12px; bottom: 12px; font-size: 12px; font-weight: 600; color: #fff; background: rgba(0,0,0,.45); padding: 4px 9px; border-radius: 20px; }
+@media (max-width: 560px) { .co-card .co-facts { grid-template-columns: 1fr 1fr; row-gap: 14px; } }
+</style>
+</head>
+<body class="has-hero" data-page="home">
+<main>
+
+<section class="hero hero-film">
+  <div class="hero-media"><video id="heroVideo" data-sm="assets/video/ludun-25s-720.mp4" data-lg="assets/video/ludun-25s-1080.mp4" poster="assets/img/hero-25s-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ludun factories and products, 25-second film"></video></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="hero-tag" data-zh="陆盾集团 · 始于2000年 · 中国与埃及双基地">Ludun Group · Est. 2000 · China and Egypt</span>
+      <h1 data-zh="服装辅料，<br>出自集团自有工厂。">Garment trims, made in our own factories.</h1>
+      <p class="lead" data-zh="我们为国际服装品牌生产纽扣、绳带、织带、商标与五金。两个生产基地：中国嘉善的凯盾，埃及苏伊士运河旁的维斯凯。">Buttons, cords, tapes, labels and hardware for international apparel brands, from two production hubs: Kaidun in Jiashan, China, and VISKAI on the Suez Canal, Egypt.</p>
+      <div class="btns">
+        <a class="btn gold" href="#group"><span data-zh="两个基地">Our two hubs</span> <span class="arr">↓</span></a>
+        <a class="btn line" href="#film"><span data-zh="观看宣传片">Watch our film</span> <span class="arr">▶</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(function () { var v = document.getElementById('heroVideo'); v.src = v.dataset[matchMedia('(max-width: 820px)').matches ? 'sm' : 'lg']; var pr = v.play(); if (pr) pr.catch(function () {}); })();
+</script>
+
+<section class="section" id="group">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="num"><i>01</i> / <span data-zh="双基地">Two hubs</span></span><h2 class="h2" data-zh="两个基地，<br>一个集团。">Two hubs.<br>One group.</h2></div>
+      <p class="lead" data-zh="中国凯盾：今天的全品类生产与开发中心。埃及维斯凯：就近服务欧洲、中东与非洲的区域工厂。两地由集团统一管理、统一对接。">China: Kaidun, our full-range production and development base today. Egypt: VISKAI, a nearshore plant for Europe, the Middle East and Africa. Both are managed by one group team.</p>
+    </div>
+    <div class="companies rv">
+      <a class="co-card" href="kaidun.html">
+        <div class="ph"><img src="assets/img/f-building-logo.jpg" alt="Kaidun sign on the factory building, Xitang, Jiashan"></div>
+        <div class="co-body">
+          <span class="track" data-zh="基地 01 · 中国">Hub 01 · China</span>
+          <span class="status" data-zh="运营中">Operating</span>
+          <span class="where" data-zh="中国浙江嘉善 · 嘉善凯盾服饰有限公司">Jiashan, Zhejiang, China · Jiashan Kaidun Garments Co., Ltd.</span>
+          <h3 data-zh="凯盾">Kaidun</h3>
+          <p data-zh="集团的第一座工厂，全部现有产品在这里开发和生产。七个车间覆盖纺织辅料、纽扣与五金，OEM与ODM，常规打样约7天。">The group's first factory, where every current product is developed and made. Seven workshops across textile trims, buttons and hardware, on OEM and ODM terms. Standard samples are typically ready within seven days.</p>
+          <div class="co-facts">
+            <div><b>2000</b><span data-zh="创立">Founded</span></div>
+            <div><b>8,000 m²</b><span data-zh="工厂面积">Factory</span></div>
+            <div><b>7</b><span data-zh="自有车间">Own workshops</span></div>
+            <div><b>70+</b><span data-zh="员工">People</span></div>
+          </div>
+          <span class="go" data-zh="了解凯盾 <span class='arr'>→</span>">About Kaidun <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="co-card vk" href="viskai.html">
+        <div class="ph"><img loading="lazy" src="assets/img/viskai-render.jpg" alt="Rendering of the planned VISKAI plant, West Qantara, Egypt"><span class="ph-note" data-zh="规划效果图">Rendering</span></div>
+        <div class="co-body">
+          <span class="track" data-zh="基地 02 · 埃及">Hub 02 · Egypt</span>
+          <span class="status plan" data-zh="建设中">In development</span>
+          <span class="where" data-zh="埃及苏伊士运河经济区 · 维斯凯服装辅料（埃及）有限责任公司">SCZone, Egypt · Viskai Garment Accessories Egypt LLC</span>
+          <h3 data-zh="维斯凯">VISKAI</h3>
+          <p data-zh="位于西坎塔拉园区的一体化辅料工厂，分三期建设。一期为染纱、缝纫线、织带、绳带与塑料配件；建成前由凯盾供货。">An integrated trims plant in West Qantara, built in three phases. Phase I covers yarn dyeing, thread, tapes, cords and plastic hardware. Kaidun supplies until it opens.</p>
+          <div class="co-facts">
+            <div><b>~30,000 m²</b><span data-zh="土地面积">Land</span></div>
+            <div><b>~53,000 m²</b><span data-zh="规划建筑面积">Planned floor area</span></div>
+            <div><b data-zh="3期">3 phases</b><span data-zh="5年内建成">Over five years</span></div>
+            <div><b>~200</b><span data-zh="规划岗位">Planned jobs</span></div>
+          </div>
+          <span class="go" data-zh="了解维斯凯 <span class='arr'>→</span>">About VISKAI <span class="arr">→</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film">
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:0">
+      <div><span class="num"><i>▶</i> / <span data-zh="宣传片">Our film</span></span><h2 class="h2" data-zh="三分钟，<br>走进陆盾。">Three minutes<br>inside Ludun.</h2></div>
+      <p class="lead" data-zh="从嘉善的车间、AI质检和认证，到埃及西坎塔拉的维斯凯基地。中英双语字幕。">From the Jiashan workshops, AI-assisted inspection and certificates to the VISKAI base in West Qantara, Egypt. English and Chinese subtitles.</p>
+    </div>
+    <div class="player rv" id="player">
+      <video id="filmVideo" preload="none" playsinline controls poster="assets/img/film-poster.jpg?v=2">
+        <source src="assets/video/ludun-film-1080.mp4" type="video/mp4">
+      </video>
+      <button class="play" type="button" aria-label="Play the Ludun film"><i></i><span data-zh="播放宣传片 · 3分钟">Play film · 3 min</span></button>
+    </div>
+    <div class="film-meta"><span data-zh="时长 2:57">Runtime 2:57</span><span data-zh="字幕：英文 / 中文">Subtitles: English / Chinese</span><span data-zh="拍摄于嘉善凯盾">Filmed at Kaidun, Jiashan</span></div>
+  </div>
+</section>
+<script>
+(function () {
+  var p = document.getElementById('player'), v = document.getElementById('filmVideo'), hv = document.getElementById('heroVideo');
+  p.querySelector('.play').addEventListener('click', function () { p.classList.add('on'); v.play(); });
+  v.addEventListener('play', function () { p.classList.add('on'); hv.pause(); });
+  v.addEventListener('pause', function () { hv.play().catch(function () {}); });
+})();
+</script>
+
+<section class="section tight bg-white">
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:28px">
+      <div><span class="num"><i>02</i> / <span data-zh="供货经历">Track record</span></span><h2 class="h2" data-zh="为国际知名品牌提供服装辅料。">Trims for leading international brands.</h2></div>
+      <p class="lead" data-zh="我们生产的纽扣、绳带、织带与商标已用于以下品牌的服装，订单来自品牌直接采购或为其生产的成衣工厂。">Our buttons, cords, tapes and labels have been used on garments for the brands below, ordered either directly by the brand or through the garment manufacturers that produce for them.</p>
+    </div>
+    <div class="brandwall rv">
+      <div data-zh="部分供货品牌（排名不分先后）<a class='fn' href='#brand-note' aria-label='见页面底部注释'>*</a>">Selected brands, listed in no particular order<a class="fn" href="#brand-note" aria-label="See the note at the bottom of the page">*</a></div>
+      <span>adidas</span><span>NIKE</span><span>UNIQLO</span><span>TARGET</span><span>Reebok</span>
+      <span class="wide">NEW BALANCE</span><span class="wide">UNDER ARMOUR</span><span>JORDAN</span><span>H&amp;M</span><span>ZARA</span>
+      <span>GAP</span><span>Columbia</span><span>Champion</span><span>FILA</span><span class="wide">TOMMY HILFIGER</span>
+      <span class="wide">CALVIN KLEIN</span><span>AMO</span><span class="wide">JOHN DEERE</span><span>GERRY</span><span class="more" data-zh="等品牌">and others</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="num"><i>03</i> / <span data-zh="能力">Capabilities</span></span><h2 class="h2" data-zh="从开模到出货，<br>全程自主完成。">End to end.<br>In-house.</h2></div>
+      <p class="lead" data-zh="多数辅料企业将开模、电镀与染色外包。我们坚持在厂内完成，开发周期更短，颜色更稳定，交期更可控。">Many trim suppliers outsource tooling, plating and dyeing. We keep these processes in-house, which shortens development, improves colour consistency and makes delivery more reliable.</p>
+    </div>
+    <div class="caps rv">
+      <article class="capc"><div class="ph"><img loading="lazy" src="assets/img/f-webbing-looms.jpg" alt="Needle looms in the webbing workshop"></div><span class="n">01</span><h3 data-zh="织造与编织">Weaving &amp; braiding</h3><p data-zh="电脑提花窄幅织机与编织机，生产织带、松紧带、织唛与绳带。">Jacquard narrow looms and braiders for tapes, elastics, woven labels and cords.</p></article>
+      <article class="capc"><div class="ph"><img loading="lazy" src="assets/img/f-metal-press.jpg" alt="Metal stamping presses"></div><span class="n">02</span><h3 data-zh="冲压、注塑与树脂">Stamping, moulding &amp; resin</h3><p data-zh="金属扣冲压、塑料配件注塑与树脂扣生产。">Metal stamping, plastic injection moulding and resin button production.</p></article>
+      <article class="capc"><div class="ph"><img loading="lazy" src="assets/img/f-plated-parts.jpg" alt="Plated metal parts"></div><span class="n">03</span><h3 data-zh="模具、电镀与染色">Moulds, plating &amp; dyeing</h3><p data-zh="自主开模，本厂电镀、喷漆与染色，配色和表面处理不依赖外发。">Tooling cut in-house, with plating, spraying and dyeing on site, so colour and finish stay under our control.</p></article>
+      <article class="capc"><div class="ph"><img loading="lazy" src="assets/img/f-qc-ai-screen.jpg" alt="AI-assisted inspection screen"></div><span class="n">04</span><h3 data-zh="检验与测试">Inspection &amp; testing</h3><p data-zh="每个车间设检验点，织带与纽扣产线配AI视觉检测。">An inspection point in every workshop, and AI vision checks on the tape and button lines.</p></article>
+    </div>
+    <div class="makes rv">
+      <ul>
+        <li><span class="lbl" data-zh="我们生产：">What we make:</span></li>
+        <li><a href="products.html?cat=tapes" data-zh="织带与松紧带">Tapes &amp; elastics</a></li>
+        <li><a href="products.html?cat=cords" data-zh="绳带">Cords</a></li>
+        <li><a href="products.html?cat=buttons" data-zh="纽扣">Buttons</a></li>
+        <li><a href="products.html?cat=labels" data-zh="商标与徽章">Labels &amp; patches</a></li>
+        <li><a href="products.html?cat=hardware" data-zh="五金配件">Hardware</a></li>
+        <li><a href="products.html?cat=finishing" data-zh="后整理与包装">Finishing</a></li>
+      </ul>
+      <a class="link" href="quality.html#workshops" data-zh="走进车间 <span class='arr'>→</span>">Inside the workshops <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="num"><i>04</i> / <span data-zh="合规">Compliance</span></span><h2 class="h2" data-zh="经过审核，<br>写清范围。">Audited,<br>not assumed.</h2></div>
+      <p class="lead" data-zh="以下证书与审核均由嘉善凯盾持有，每项只覆盖所列范围。询价时我们会提供与您订单对应的最新文件。">All held by Jiashan Kaidun, each covering only the scope listed. Current copies relevant to your order are available on request.</p>
+    </div>
+    <div class="cert5 rv">
+      <div><span class="mk">amfori BSCI</span><span class="what" data-zh="社会责任审核">Social compliance audit</span><span class="scope" data-zh="嘉善工厂的劳工、健康安全与管理体系">Labour, health &amp; safety and management at the Jiashan site</span></div>
+      <div><span class="mk">OEKO-TEX®</span><span class="what">Standard 100 · Class I</span><span class="scope" data-zh="指定的纽扣、扣具、绳带、松紧带、印标与织带">Named buttons, closures, cords, elastics, printed labels and tapes</span></div>
+      <div><span class="mk">GRS</span><span class="what" data-zh="全球回收标准">Global Recycled Standard</span><span class="scope" data-zh="指定的再生ABS与再生PET纽扣">Named recycled ABS and recycled PET buttons</span></div>
+      <div><span class="mk">FSC®</span><span class="what" data-zh="产销监管链">Chain of custody</span><span class="scope" data-zh="吊牌、不干胶标签与色卡等纸品">Hangtags, adhesive labels and colour cards</span></div>
+      <div><span class="mk">Disney FAMA</span><span class="what" data-zh="迪士尼工厂与商品授权">Facility &amp; Merchandise Authorization</span><span class="scope" data-zh="嘉善工厂获授权生产迪士尼品牌商品（含漫威、皮克斯、星球大战）">Jiashan site authorized for Disney-branded products, including Marvel, Pixar and Star Wars</span></div>
+      <div><span class="mk">Intertek TQP</span><span class="what" data-zh="工厂质量评估">Factory quality assessment</span><span class="scope" data-zh="管理、过程控制与产品测试">Management, process control and product testing</span></div>
+    </div>
+    <div class="cert-foot rv">
+      <p class="muted small" data-zh="证书编号、有效期与原件扫描件可应要求提供。">Certificate numbers, validity dates and scanned originals are available on request.</p>
+      <a class="link" href="quality.html#certificates" data-zh="查看每项证书范围 <span class='arr'>→</span>">Full scope of each certificate <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="world">
+  <div class="wrap">
+    <div class="head rv" style="margin-bottom:0">
+      <div><span class="num"><i>05</i> / <span data-zh="布局">Footprint</span></span><h2 class="h2" data-zh="两座工厂，<br>供货全球。">Two factories.<br>Shipping worldwide.</h2></div>
+      <p class="lead" data-zh="凯盾从嘉善向亚洲、美洲与欧洲的服装厂供货；苏伊士运河旁的维斯凯建成后，将就近服务欧洲、非洲、中东与美国。纽约与巴黎办事处就近服务北美与欧洲客户。">Kaidun ships from Jiashan to garment makers across Asia, the Americas and Europe. VISKAI, on the Suez Canal, will add a second hub closer to Europe, Africa, the Middle East and the US. Offices in New York and Paris support customers in North America and Europe.</p>
+    </div>
+  </div>
+  <div class="wmap rv" aria-hidden="true">
+    <img loading="lazy" src="assets/img/world-map.jpg" srcset="assets/img/world-map-1200.jpg 1200w, assets/img/world-map.jpg 2400w" sizes="(max-width: 1500px) 100vw, 1500px" alt="">
+    <svg class="routes" viewBox="0 0 2400 1000" aria-hidden="true"><defs><linearGradient id="hublink" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#4cc98b"/><stop offset="1" stop-color="#f0b450"/></linearGradient></defs><path class="link" d="M2005.9 360.7Q1710.5 266.6 1415.3 361.4" pathLength="1" style="--d:.2s"/><path class="r cn" d="M2005.9 360.7Q2061.6 318.2 2131.3 325.9" pathLength="1" style="--d:0.95s"/><path class="p cn" d="M2005.9 360.7Q2061.6 318.2 2131.3 325.9" pathLength="1" style="--d:2.35s;--t:2.83s"/><path class="r cn" d="M2005.9 360.7Q1941.2 377.1 1905.7 433.6" pathLength="1" style="--d:1.30s"/><path class="p cn" d="M2005.9 360.7Q1941.2 377.1 1905.7 433.6" pathLength="1" style="--d:2.70s;--t:3.06s"/><path class="r cn" d="M2005.9 360.7Q1981.2 453.3 1899.5 503.2" pathLength="1" style="--d:1.65s"/><path class="p cn" d="M2005.9 360.7Q1981.2 453.3 1899.5 503.2" pathLength="1" style="--d:3.05s;--t:3.29s"/><path class="r cn" d="M2005.9 360.7Q2026.8 514.1 1936.1 639.5" pathLength="1" style="--d:2.00s"/><path class="p cn" d="M2005.9 360.7Q2026.8 514.1 1936.1 639.5" pathLength="1" style="--d:3.40s;--t:3.52s"/><path class="r cn" d="M2005.9 360.7Q1893.8 346.3 1802.7 413.2" pathLength="1" style="--d:2.35s"/><path class="p cn" d="M2005.9 360.7Q1893.8 346.3 1802.7 413.2" pathLength="1" style="--d:3.75s;--t:3.75s"/><path class="r cn" d="M2005.9 360.7Q2405.6 236.5 2811.7 337.9" pathLength="1" style="--d:2.70s"/><path class="p cn" d="M2005.9 360.7Q2405.6 236.5 2811.7 337.9" pathLength="1" style="--d:4.10s;--t:3.98s"/><path class="r cn" d="M2005.9 360.7Q2405.6 236.5 2811.7 337.9" pathLength="1" transform="translate(-2400 0)" style="--d:2.70s"/><path class="p cn" d="M2005.9 360.7Q2405.6 236.5 2811.7 337.9" pathLength="1" transform="translate(-2400 0)" style="--d:4.10s;--t:3.98s"/><path class="r eg" d="M1415.3 361.4Q1419.2 319.6 1393.2 286.7" pathLength="1" style="--d:1.10s"/><path class="p eg" d="M1415.3 361.4Q1419.2 319.6 1393.2 286.7" pathLength="1" style="--d:2.50s;--t:2.83s"/><path class="r eg" d="M1415.3 361.4Q1294.1 269.0 1142.6 285.7" pathLength="1" style="--d:1.45s"/><path class="p eg" d="M1415.3 361.4Q1294.1 269.0 1142.6 285.7" pathLength="1" style="--d:2.85s;--t:3.06s"/><path class="r eg" d="M1415.3 361.4Q1286.4 298.2 1149.4 341.4" pathLength="1" style="--d:1.80s"/><path class="p eg" d="M1415.3 361.4Q1286.4 298.2 1149.4 341.4" pathLength="1" style="--d:3.20s;--t:3.29s"/><path class="r eg" d="M1415.3 361.4Q1468.9 433.0 1458.3 521.8" pathLength="1" style="--d:2.15s"/><path class="p eg" d="M1415.3 361.4Q1468.9 433.0 1458.3 521.8" pathLength="1" style="--d:3.55s;--t:3.52s"/><path class="r eg" d="M1415.3 361.4Q1342.0 255.3 1215.7 229.0" pathLength="1" style="--d:2.50s"/><path class="p eg" d="M1415.3 361.4Q1342.0 255.3 1215.7 229.0" pathLength="1" style="--d:3.90s;--t:3.75s"/><path class="r eg" d="M1415.3 361.4Q1075.5 183.4 706.6 288.9" pathLength="1" style="--d:2.85s"/><path class="p eg" d="M1415.3 361.4Q1075.5 183.4 706.6 288.9" pathLength="1" style="--d:4.25s;--t:3.98s"/></svg>
+    <div class="pin mkt t" style="left:88.80%;top:32.59%;--d:2.05s"><i></i><span data-zh="日本">Japan</span></div>
+    <div class="pin mkt r" style="left:79.40%;top:43.36%;--d:2.40s"><i></i><span data-zh="越南">Vietnam</span></div>
+    <div class="pin mkt l" style="left:79.14%;top:50.32%;--d:2.75s"><i></i><span data-zh="柬埔寨">Cambodia</span></div>
+    <div class="pin mkt b" style="left:80.67%;top:63.95%;--d:3.10s"><i></i><span data-zh="印度尼西亚">Indonesia</span></div>
+    <div class="pin mkt l" style="left:75.11%;top:41.32%;--d:3.45s"><i></i><span data-zh="孟加拉国">Bangladesh</span></div>
+    <div class="pin mkt b" style="left:17.16%;top:33.79%;--d:3.80s"><i></i><span data-zh="美国">USA</span></div>
+    <div class="pin mkt t" style="left:58.05%;top:28.67%;--d:2.20s"><i></i><span data-zh="土耳其">Turkey</span></div>
+    <div class="pin mkt l" style="left:47.61%;top:28.57%;--d:2.55s"><i></i><span data-zh="葡萄牙">Portugal</span></div>
+    <div class="pin mkt l" style="left:47.89%;top:34.14%;--d:2.90s"><i></i><span data-zh="摩洛哥">Morocco</span></div>
+    <div class="pin mkt r" style="left:60.76%;top:52.18%;--d:3.25s"><i></i><span data-zh="埃塞俄比亚">Ethiopia</span></div>
+    <div class="pin office l" style="left:29.44%;top:28.89%"><i></i><span data-zh="纽约<small>办事处</small>">New York<small>Office</small></span></div>
+    <div class="pin office l" style="left:50.65%;top:22.90%"><i></i><span data-zh="巴黎<small>办事处</small>">Paris<small>Office</small></span></div>
+    <div class="pin hub cn l" style="left:83.58%;top:36.07%"><i></i><span data-zh="嘉善 · 中国<small>凯盾工厂 · 运营中</small>">Jiashan · China<small>Kaidun factory · operating</small></span></div>
+    <div class="pin hub eg b" style="left:58.97%;top:36.14%"><i></i><span data-zh="苏伊士运河经济区 · 埃及<small>维斯凯工厂 · 建设中</small>">SCZone · Egypt<small>VISKAI factory · in development</small></span></div>
+  </div>
+  <div class="wrap">
+    <ul class="wkey rv">
+      <li class="cn" data-zh="凯盾工厂 · 运营中">Kaidun factory · operating</li>
+      <li class="eg" data-zh="维斯凯工厂 · 建设中">VISKAI factory · in development</li>
+      <li class="of" data-zh="办事处">Offices</li>
+      <li class="mk" data-zh="供货市场">Markets we ship to</li>
+    </ul>
+    <div class="places rv">
+      <a class="place" href="kaidun.html"><span class="code">01 / CN</span><b data-zh="中国 · 嘉善">Jiashan, China</b><p data-zh="集团总部 · 凯盾工厂 · 全品类生产与开发">Group headquarters · Kaidun factory · all current production and development</p><span class="status" data-zh="运营中">Operating</span></a>
+      <a class="place" href="viskai.html"><span class="code">02 / EG</span><b data-zh="埃及 · 西坎塔拉">West Qantara, Egypt</b><p data-zh="维斯凯工厂 · 苏伊士运河经济区 · 一期纺织辅料与塑料配件">VISKAI plant · Suez Canal Economic Zone · Phase I textile trims and plastic hardware</p><span class="status plan" data-zh="建设中">In development</span></a>
+      <a class="place" href="contact.html"><span class="code">03 / US</span><b data-zh="美国 · 纽约">New York, USA</b><p data-zh="办事处 · 就近服务北美客户">Office · serving customers in North America</p><span class="status office" data-zh="办事处">Office</span></a>
+      <a class="place" href="contact.html"><span class="code">04 / FR</span><b data-zh="法国 · 巴黎">Paris, France</b><p data-zh="办事处 · 就近服务欧洲客户">Office · serving customers in Europe</p><span class="status office" data-zh="办事处">Office</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2 data-zh="与陆盾合作。">Work with Ludun.</h2>
+      <p data-zh="索取完整目录、预约验厂或发送技术包，我们将在一个工作日内回复。">Request the full catalogue, arrange a factory visit or send us your tech pack. We respond within one business day.</p>
+      <div class="btns">
+        <a class="btn gold" href="contact.html"><span data-zh="联系我们">Contact us</span> <span class="arr">→</span></a>
+        <a class="btn line" href="products.html" style="color:#fff" data-zh="产品目录">Product catalogue</a>
+      </div>
+    </div>
+    <div class="cta-contact">
+      <a href="mailto:jana@lu-dun.com"><span data-zh="邮箱">Email</span>jana@lu-dun.com</a>
+      <a href="tel:+8657384466850"><span data-zh="电话">Phone</span>+86 573 8446 6850</a>
+      <div><span data-zh="微信">WeChat</span>ludun13857313982</div>
+    </div>
+  </div>
+</section>
+
+<p class="page-note" id="brand-note" data-zh="* 品牌名称及商标归各自所有者所有。此处仅以文字列出，用于说明我们的供货经历，不代表与这些品牌有合作关系或获得其认可。">* Brand names and trademarks belong to their owners. They are listed as plain text to describe our supply history and do not imply a partnership with, or endorsement by, these brands.</p>
+</main>
+<script src="assets/site.js?v=22"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact & quote request · Ludun Group</title>
+<meta name="description" content="Request a quote or samples from Ludun Group. Email jana@lu-dun.com or call +86 573 8446 6850.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ludun Group">
+<meta property="og:title" content="Contact & quote request · Ludun Group">
+<meta property="og:description" content="Request a quote or samples from Ludun Group. Email jana@lu-dun.com or call +86 573 8446 6850.">
+<meta property="og:image" content="https://www.lu-dun.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=22">
+<link rel="icon" href="assets/img/ludun-mark.png">
+<style>
+.contact-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; }
+.form { background: var(--white); border-radius: var(--r); padding: clamp(24px, 4vw, 48px); }
+.form h2 { font-size: 26px; margin-bottom: 6px; }
+.form .intro { color: var(--ink-3); font-size: 15px; margin-bottom: 30px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 18px; }
+.field label, .field legend { font-size: 14px; font-weight: 600; }
+.field label .opt { font-weight: 400; color: var(--ink-3); }
+input, select, textarea { font: inherit; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid transparent; border-radius: var(--r); padding: 13px 14px; transition: border-color .2s, background .2s; width: 100%; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--green); background: #fff; }
+textarea { min-height: 130px; resize: vertical; }
+fieldset { border: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.chips label { position: relative; }
+.chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chips span { display: inline-block; padding: 9px 14px; border-radius: 40px; background: var(--paper); font-size: 14.5px; font-weight: 500; cursor: pointer; transition: background .2s, color .2s; }
+.chips input:checked + span { background: var(--green); color: #fff; }
+.chips input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
+.err { color: #a12a24; font-size: 14px; margin-bottom: 14px; display: none; }
+.form-note { font-size: 13px; color: var(--ink-3); margin-top: 14px; }
+.side h3 { font-size: 20px; margin-bottom: 14px; }
+.side .block { padding: 26px 0; border-top: 1px solid var(--line); }
+.side .block:first-child { border-top: 0; padding-top: 0; }
+.side dl { display: grid; grid-template-columns: 90px 1fr; gap: 10px 16px; font-size: 15.5px; }
+.side dt { color: var(--ink-3); font-size: 14px; }
+.side a:hover { color: var(--gold-ink); }
+.done { display: none; background: var(--green-soft); border-radius: var(--r); padding: 22px; margin-top: 18px; font-size: 15px; }
+.done.show { display: block; }
+.done pre { white-space: pre-wrap; font: inherit; font-size: 14px; background: #fff; padding: 14px; border-radius: var(--r); margin: 12px 0; max-height: 220px; overflow: auto; }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body data-page="contact">
+<main>
+
+<section class="page-hero" style="padding-bottom:clamp(32px,4vw,56px)">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html" data-zh="首页">Home</a><span>/</span><span data-zh="联系我们">Contact</span></div>
+    <div class="head" style="margin-bottom:0">
+      <h1 class="h1 rv" data-zh="请介绍您的项目需求。">Tell us about your project.</h1>
+      <p class="lead rv" data-zh="请填写以下需求单，或通过邮件、电话、微信与我们联系。我们将在一个工作日内回复。">Complete the brief below, or contact us by email, phone or WeChat. We respond within one business day.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <form class="form rv" id="brief" novalidate>
+      <h2 data-zh="询价需求单">Project brief</h2>
+      <p class="intro" data-zh="提交后会用您的邮箱软件生成一封发给 jana@lu-dun.com 的邮件，您可以在发送前检查并附上技术包。">Submitting opens an email to jana@lu-dun.com in your own mail app, so you can check it and attach your tech pack before sending.</p>
+
+      <div class="row">
+        <div class="field"><label for="name" data-zh="姓名">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="company" data-zh="公司">Company</label><input id="company" name="company" autocomplete="organization" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="email" data-zh="邮箱">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="country" data-zh="国家 / 地区">Country</label><input id="country" name="country" autocomplete="country-name"></div>
+      </div>
+
+      <fieldset class="field">
+        <legend data-zh="需要的品类">Products you need</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="products" value="Tapes & elastics" data-key="tapes"><span data-zh="织带与松紧带">Tapes &amp; elastics</span></label>
+          <label><input type="checkbox" name="products" value="Cords & drawcords" data-key="cords"><span data-zh="绳带与抽绳">Cords &amp; drawcords</span></label>
+          <label><input type="checkbox" name="products" value="Buttons" data-key="buttons"><span data-zh="纽扣">Buttons</span></label>
+          <label><input type="checkbox" name="products" value="Labels & patches" data-key="labels"><span data-zh="商标与徽章">Labels &amp; patches</span></label>
+          <label><input type="checkbox" name="products" value="Metal & plastic hardware" data-key="hardware"><span data-zh="金属与塑料配件">Hardware</span></label>
+          <label><input type="checkbox" name="products" value="Finishing & packaging" data-key="finishing"><span data-zh="后整理与包装">Finishing &amp; packaging</span></label>
+        </div>
+      </fieldset>
+
+      <div class="row">
+        <div class="field"><label for="qty" data-zh="预计数量 <span class='opt'>(选填)</span>">Estimated quantity <span class="opt">(optional)</span></label><input id="qty" name="qty" data-zh-ph="例如 每款 5,000 件" placeholder="e.g. 5,000 pcs per style"></div>
+        <div class="field"><label for="date" data-zh="需要交期 <span class='opt'>(选填)</span>">Needed by <span class="opt">(optional)</span></label><input id="date" name="date" data-zh-ph="例如 2027年3月" placeholder="e.g. March 2027"></div>
+      </div>
+      <div class="field">
+        <label for="ship" data-zh="交货地 / 服装厂所在地">Deliver to</label>
+        <select id="ship" name="ship">
+          <option value="Asia" data-zh="亚洲">Asia</option>
+          <option value="Egypt / North Africa" data-zh="埃及 / 北非">Egypt / North Africa</option>
+          <option value="Europe / Turkey" data-zh="欧洲 / 土耳其">Europe / Turkey</option>
+          <option value="Americas" data-zh="美洲">Americas</option>
+          <option value="Other / not sure" data-zh="其他 / 不确定">Other / not sure</option>
+        </select>
+      </div>
+      <div class="field"><label for="msg" data-zh="需求说明">Requirements</label><textarea id="msg" name="msg" data-zh-ph="材料、尺寸、颜色、Logo、认证要求……" placeholder="Material, size, colour, logo, compliance requirements…"></textarea></div>
+
+      <p class="err" id="err" data-zh="请填写姓名、公司和有效的邮箱。">Please add your name, company and a valid email.</p>
+      <button class="btn" type="submit"><span data-zh="生成询价邮件">Create quote email</span> <span class="arr">→</span></button>
+      <p class="form-note" data-zh="我们只用这些信息回复您的询价。">We only use these details to answer your enquiry.</p>
+      <div class="done" id="done">
+        <b data-zh="邮件已在您的邮箱软件中打开。">Your email app should now be open with this brief.</b>
+        <p data-zh="如果没有打开，请复制以下内容发送到 jana@lu-dun.com：">If nothing opened, copy the text below and send it to jana@lu-dun.com:</p>
+        <pre id="draft"></pre>
+        <button class="btn line" type="button" id="copy" style="height:42px"><span data-zh="复制内容">Copy text</span></button>
+      </div>
+    </form>
+
+    <aside class="side rv">
+      <div class="block">
+        <h3 data-zh="直接联系">Direct contacts</h3>
+        <dl>
+          <dt data-zh="邮箱">Email</dt><dd><a href="mailto:jana@lu-dun.com">jana@lu-dun.com</a></dd>
+          <dt data-zh="电话">Phone</dt><dd><a href="tel:+8657384466850">+86 573 8446 6850</a></dd>
+          <dt data-zh="手机">Mobile</dt><dd><a href="tel:+8613857313982">+86 138 5731 3982</a></dd>
+          <dt data-zh="微信">WeChat</dt><dd>ludun13857313982</dd>
+          <dt data-zh="网站">Web</dt><dd>www.lu-dun.com</dd>
+        </dl>
+      </div>
+      <div class="block">
+        <h3 data-zh="中国 · 嘉善凯盾">China · Kaidun</h3>
+        <p class="muted" style="margin-bottom:14px" data-zh="浙江省嘉善县西塘镇开元路155号<br>集团总部与全部现有生产">No. 155 Kaiyuan Road, Xitang Town, Jiashan County, Zhejiang, China<br>Group headquarters and all current production</p>
+        <div class="ph r169"><img src="assets/img/f-building-logo.jpg" alt="Kaidun sign on the factory building, Xitang, Jiashan"></div>
+      </div>
+      <div class="block">
+        <h3 data-zh="埃及 · 维斯凯">Egypt · VISKAI</h3>
+        <p class="muted" data-zh="苏伊士运河经济区西坎塔拉园区<br>建设中，埃及供货事宜请同样联系上方邮箱">West Qantara, Suez Canal Economic Zone, Egypt<br>In development. For Egypt supply, use the same contacts above.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+<script src="assets/catalog.js?v=22"></script>
+<script src="assets/site.js?v=22"></script>
+<script>
+(function(){
+  var f=document.getElementById('brief'), q=new URLSearchParams(location.search).get('interest');
+  if(q){var c=f.querySelector('[data-key="'+q+'"]'); if(c) c.checked=true;
+    if(q==='viskai'){f.ship.value='Egypt / North Africa';}
+    if(q==='compliance'){f.msg.value='Please send current certificates / audit reports for: ';}
+  }
+  // catalogue references: single ?ref= or the saved enquiry list
+  var refs=[];
+  try{refs=JSON.parse(localStorage.getItem('ludun-enquiry')||'[]');}catch(e){}
+  var one=new URLSearchParams(location.search).get('ref');
+  if(one&&refs.indexOf(one)<0)refs.unshift(one);
+  if(refs.length&&window.CATALOG){
+    var lines=refs.map(function(id){var p=window.CATALOG.find(function(x){return x.id===id});return p?('- '+p.id+'  '+p.en):null}).filter(Boolean);
+    if(lines.length){
+      f.msg.value='Catalogue references:\n'+lines.join('\n')+'\n\nColours / sizes / logo / quantity:\n'+(f.msg.value||'');
+      refs.forEach(function(id){var p=window.CATALOG.find(function(x){return x.id===id});if(p){var c=f.querySelector('[data-key="'+p.cat+'"]');if(c)c.checked=true;}});
+    }
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=f.name.value.trim()&&f.company.value.trim()&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim());
+    document.getElementById('err').style.display=ok?'none':'block';
+    if(!ok)return;
+    var prods=[].slice.call(f.querySelectorAll('[name=products]:checked')).map(function(i){return i.value}).join(', ')||'-';
+    var body=['Name: '+f.name.value,'Company: '+f.company.value,'Email: '+f.email.value,'Country: '+(f.country.value||'-'),'Products: '+prods,'Quantity: '+(f.qty.value||'-'),'Needed by: '+(f.date.value||'-'),'Deliver to: '+f.ship.value,'','Details:',f.msg.value||'-'].join('\n');
+    document.getElementById('draft').textContent=body;
+    document.getElementById('done').classList.add('show');
+    location.href='mailto:jana@lu-dun.com?subject='+encodeURIComponent('Quote request · '+f.company.value)+'&body='+encodeURIComponent(body);
+  });
+  document.getElementById('copy').addEventListener('click',function(){
+    try{navigator.clipboard.writeText('To: jana@lu-dun.com\n\n'+document.getElementById('draft').textContent);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
