@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site.css?v=22">
+<link rel="stylesheet" href="assets/site.css?v=23">
 <link rel="icon" href="assets/img/ludun-mark.png">
 <style>
 .about-hero h1 { font-size: clamp(44px, 6.6vw, 100px); max-width: 15ch; }
@@ -54,18 +54,25 @@
 @media (max-width: 1000px) {
   .story-grid { grid-template-columns: 1fr; }
   .story-grid .ph { aspect-ratio: 16/10; }
-  .values, .people { grid-template-columns: 1fr 1fr; }
-  .person:first-child { grid-column: 1 / -1; }
+  .values { grid-template-columns: 1fr 1fr; }
+  /* the two chairmen side by side, then the three managers in one row: no empty slot */
+  .people { grid-template-columns: repeat(6, 1fr); }
+  .person { grid-column: span 2; }
+  .person:nth-child(-n+2) { grid-column: span 3; }
   .tl-row { grid-template-columns: 150px 1fr; }
   .tl-year { font-size: 26px; }
   .tl-desc { grid-column: 2; }
 }
 @media (max-width: 560px) {
   .values, .struct { grid-template-columns: 1fr; }
-  .people { gap: 12px; }
   .person { padding: 20px 18px 22px; }
   .person .ini { font-size: 36px; padding-bottom: 28px; }
   .person b { font-size: 16.5px; }
+  .people { gap: 10px; }
+  .person:nth-child(n+3) { padding: 16px 12px 18px; }
+  .person:nth-child(n+3) .ini { font-size: 28px; padding-bottom: 20px; }
+  .person:nth-child(n+3) .role { font-size: 12px; }
+  .person:nth-child(n+3) b { font-size: 14.5px; }
   .tl-row { grid-template-columns: 1fr; gap: 8px; }
   .tl-desc { grid-column: 1; }
   .about-wide { aspect-ratio: 4/3; }
@@ -202,8 +209,8 @@
   <div class="wrap">
     <div class="head rv"><div><span class="kicker" data-zh="管理团队">Leadership</span><h2 class="h2" data-zh="集团管理层。">Leadership team.</h2></div></div>
     <div class="people rv">
-      <div class="person"><span class="ini" aria-hidden="true">LJ</span><span class="role" data-zh="董事长">Chairman</span><b data-zh="陆建伟">Lu Jianwei</b><span class="alt" data-zh="Lu Jianwei">陆建伟</span></div>
       <div class="person"><span class="ini" aria-hidden="true">QG</span><span class="role" data-zh="董事长">Chairman</span><b data-zh="秦国良">Qin Guoliang</b><span class="alt" data-zh="Qin Guoliang">秦国良</span></div>
+      <div class="person"><span class="ini" aria-hidden="true">LJ</span><span class="role" data-zh="董事长">Chairman</span><b data-zh="陆建伟">Lu Jianwei</b><span class="alt" data-zh="Lu Jianwei">陆建伟</span></div>
       <div class="person"><span class="ini" aria-hidden="true">ZJ</span><span class="role" data-zh="总经理">General Manager</span><b data-zh="卓静娟">Zhuo Jingjuan</b><span class="alt" data-zh="Zhuo Jingjuan">卓静娟</span></div>
       <div class="person"><span class="ini" aria-hidden="true">CC</span><span class="role" data-zh="销售部经理">Head of Sales</span><b>Chloe Chun</b></div>
       <div class="person"><span class="ini" aria-hidden="true">ML</span><span class="role" data-zh="供应链部经理">Head of Supply Chain</span><b>Michael Lu</b></div>
@@ -227,6 +234,6 @@
 </section>
 
 </main>
-<script src="assets/site.js?v=22"></script>
+<script src="assets/site.js?v=23"></script>
 </body>
 </html>

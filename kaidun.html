@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site.css?v=22">
+<link rel="stylesheet" href="assets/site.css?v=23">
 <link rel="icon" href="assets/img/ludun-mark.png">
 <link rel="preload" as="image" href="assets/img/kaidun-sign-poster.jpg">
 <style>
@@ -62,7 +62,8 @@ body:has(.site-header:not(.hide)) .subnav { top: var(--nav-h); }
 @media (max-width: 560px) { .ws-row.n3 { grid-template-columns: 1fr 1fr; } .ws-row.n3 > :first-child { grid-column: 1 / -1; } }
 a.ws .ph img { transition: transform .8s var(--ease); }
 a.ws:hover .ph img { transform: scale(1.04); }
-a.ws .more { margin-top: 6px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.ws .b { flex: 1; }
+a.ws .more { margin-top: auto; padding-top: 6px; font-size: 14px; font-weight: 600; color: var(--ink); }   /* links line up at the bottom of each row */
 a.ws .more .arr { transition: transform .25s var(--ease); display: inline-block; }
 a.ws:hover .more .arr { transform: translateX(4px); }
 a.ws:hover h4 { color: var(--gold-ink); }
@@ -112,19 +113,19 @@ a.ws:hover h4 { color: var(--gold-ink); }
     <div class="ws-group rv">
       <div class="gh"><h3 class="h3" data-zh="纺织类">Textile trims</h3><p data-zh="织带、提花织唛、绳带与印刷。窄幅织造与编织是凯盾产量最大的部分。">Webbing, jacquard labels, cords and printing. Narrow weaving and braiding make up the largest share of our output.</p></div>
       <div class="ws-row n4">
-        <a class="ws" href="workshop-webbing.html"><div class="ph"><img src="assets/img/ws/webbing-1.jpg" alt="Needle looms" loading="lazy"></div><div class="b"><span class="n">01</span><h4 class="h3" data-zh="织带车间">Webbing workshop</h4><p data-zh="弹性与非弹性织带，按规格生产。">Elastic and non-elastic webbing, made to specification.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
-        <a class="ws" href="workshop-jacquard.html"><div class="ph"><img src="assets/img/ws/jacquard-1.jpg" alt="Jacquard loom" loading="lazy"></div><div class="b"><span class="n">02</span><h4 class="h3" data-zh="提花织唛车间">Jacquard &amp; woven label workshop</h4><p data-zh="精细织造的品牌标识。">Custom branding with fine woven detail.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
-        <a class="ws" href="workshop-cord.html"><div class="ph"><img src="assets/img/ws/cord-1.jpg" alt="Braiders" loading="lazy"></div><div class="b"><span class="n">03</span><h4 class="h3" data-zh="绳带车间">Cord workshop</h4><p data-zh="多种结构与工艺的定制绳带。">Custom cords in varied structures and finishes.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
-        <a class="ws" href="workshop-printing.html"><div class="ph"><img src="assets/img/ws/printing-1.jpg" alt="Label printing press" loading="lazy"></div><div class="b"><span class="n">04</span><h4 class="h3" data-zh="印刷车间">Printing workshop</h4><p data-zh="从印刷到成品吊牌。">From print to finished hangtag.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-webbing.html"><div class="ph"><img src="assets/img/ws/webbing-1.jpg" alt="Needle looms" loading="lazy"></div><div class="b"><span class="n">01</span><h4 class="h3" data-zh="织带车间">Webbing workshop</h4><p data-zh="弹性与非弹性织带。">Elastic and rigid tapes.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-jacquard.html"><div class="ph"><img src="assets/img/ws/jacquard-1.jpg" alt="Jacquard loom" loading="lazy"></div><div class="b"><span class="n">02</span><h4 class="h3" data-zh="提花织唛车间">Jacquard &amp; woven label workshop</h4><p data-zh="精细织造的品牌标识。">Fine woven branding.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-cord.html"><div class="ph"><img src="assets/img/ws/cord-1.jpg" alt="Braiders" loading="lazy"></div><div class="b"><span class="n">03</span><h4 class="h3" data-zh="绳带车间">Cord workshop</h4><p data-zh="多种结构的定制绳带。">Custom braided cords.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-printing.html"><div class="ph"><img src="assets/img/ws/printing-1.jpg" alt="Label printing press" loading="lazy"></div><div class="b"><span class="n">04</span><h4 class="h3" data-zh="印刷车间">Printing workshop</h4><p data-zh="从印刷到成品吊牌。">From print to hangtag.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
       </div>
     </div>
 
     <div class="ws-group rv">
       <div class="gh"><h3 class="h3" data-zh="纽扣与五金">Buttons &amp; hardware</h3><p data-zh="树脂扣、金属扣、锌合金压铸件与塑料配件。模具、电镀与喷漆均在厂内完成。">Resin buttons, metal trims, zinc die-cast parts and plastic hardware. Tooling, plating and spraying are all carried out on site.</p></div>
       <div class="ws-row n3">
-        <a class="ws" href="workshop-resin.html"><div class="ph"><img src="assets/img/ws/resin-1.jpg" alt="Resin button hall" loading="lazy"></div><div class="b"><span class="n">05</span><h4 class="h3" data-zh="树脂纽扣车间">Resin button workshop</h4><p data-zh="定制颜色、形状与表面效果。">Custom colours, shapes and surface finishes.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
-        <a class="ws" href="workshop-plastic.html"><div class="ph"><img src="assets/img/ws/plastic-1.jpg" alt="Injection machines" loading="lazy"></div><div class="b"><span class="n">06</span><h4 class="h3" data-zh="塑料配件车间">Plastic hardware workshop</h4><p data-zh="定制注塑插扣、绳扣与配件。">Custom-moulded buckles, cord locks and fittings.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
-        <a class="ws" href="workshop-metal.html"><div class="ph"><img src="assets/img/ws/metal-1.jpg" alt="Punch presses" loading="lazy"></div><div class="b"><span class="n">07</span><h4 class="h3" data-zh="合金扣与压铸车间">Metal trims &amp; die-casting workshop</h4><p data-zh="冲压与压铸金属辅料，自有电镀。">Stamped and die-cast metal trims, finished in our own plating shop.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-resin.html"><div class="ph"><img src="assets/img/ws/resin-1.jpg" alt="Resin button hall" loading="lazy"></div><div class="b"><span class="n">05</span><h4 class="h3" data-zh="树脂纽扣车间">Resin button workshop</h4><p data-zh="定制颜色、形状与表面效果。">Custom colours, shapes and finishes.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-plastic.html"><div class="ph"><img src="assets/img/ws/plastic-1.jpg" alt="Injection machines" loading="lazy"></div><div class="b"><span class="n">06</span><h4 class="h3" data-zh="塑料配件车间">Plastic hardware workshop</h4><p data-zh="定制注塑插扣与绳扣。">Buckles and cord locks.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
+        <a class="ws" href="workshop-metal.html"><div class="ph"><img src="assets/img/ws/metal-1.jpg" alt="Punch presses" loading="lazy"></div><div class="b"><span class="n">07</span><h4 class="h3" data-zh="合金扣与压铸车间">Metal trims &amp; die-casting workshop</h4><p data-zh="冲压压铸，自有电镀。">Stamped, cast, plated.</p><span class="more" data-zh="查看车间 <span class='arr'>→</span>">View workshop <span class="arr">→</span></span></div></a>
       </div>
     </div>
   </div>
@@ -163,6 +164,6 @@ a.ws:hover h4 { color: var(--gold-ink); }
 </section>
 
 </main>
-<script src="assets/site.js?v=22"></script>
+<script src="assets/site.js?v=23"></script>
 </body>
 </html>

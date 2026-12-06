@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Factory & quality · Ludun Group</title>
-<meta name="description" content="Seven in-house workshops, four-stage inspection with AI vision, and the audits and certificates held by Jiashan Kaidun, each with its scope.">
+<meta name="description" content="Seven in-house workshops, four-stage inspection with AI vision, and the audits and certificates held by Jiashan Kaidun.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ludun Group">
 <meta property="og:title" content="Factory & quality · Ludun Group">
-<meta property="og:description" content="Seven in-house workshops, four-stage inspection with AI vision, and the audits and certificates held by Jiashan Kaidun, each with its scope.">
+<meta property="og:description" content="Seven in-house workshops, four-stage inspection with AI vision, and the audits and certificates held by Jiashan Kaidun.">
 <meta property="og:image" content="https://michaellu5475.github.io/ludun-website/assets/img/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="assets/site.css?v=22">
+<link rel="stylesheet" href="assets/site.css?v=23">
 <link rel="icon" href="assets/img/ludun-mark.png">
 <style>
 .qc-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: q; }
@@ -24,14 +24,28 @@
 .qc .b::before { content: counter(q, decimal-leading-zero); font-size: 13px; font-weight: 600; color: var(--gold-ink); display: block; margin-bottom: 8px; }
 .qc h3 { font-size: 20px; margin-bottom: 8px; }
 .qc p { font-size: 15px; color: var(--ink-2); }
-.ctable { width: 100%; border-collapse: collapse; background: var(--white); border-radius: var(--r); overflow: hidden; }
-.ctable th, .ctable td { text-align: left; vertical-align: top; padding: 20px 22px; border-bottom: 1px solid var(--line-2); font-size: 15px; }
-.ctable th { font-size: 13px; font-weight: 600; color: var(--ink-3); background: var(--paper-2); }
-.ctable td:first-child { font-weight: 700; font-size: 17px; white-space: nowrap; }
-.ctable td .sub { display: block; font-weight: 400; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
-.ctable tr:last-child td { border-bottom: 0; }
-.scroll-x { overflow-x: auto; border-radius: var(--r); }
-.scroll-x table { min-width: 760px; }
+.certs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.cert { background: var(--white); padding: 26px 24px 24px; display: flex; flex-direction: column; min-height: 250px; }
+.cert .area { align-self: flex-start; font-size: 12px; font-weight: 600; color: var(--green); background: var(--green-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 26px; }
+.cert .mk { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.cert .full { font-size: 14px; color: var(--ink-3); margin-top: 6px; line-height: 1.4; }
+.cert .type { margin-top: auto; padding-top: 22px; font-size: 14px; color: var(--ink-2); line-height: 1.45; }
+.cert .type::before { content: ""; display: block; height: 1px; background: var(--line-2); margin-bottom: 14px; }
+.cert.ask { background: var(--green); color: #fff; }
+.cert.ask .area { background: rgba(255,255,255,.1); color: var(--gold); }
+.cert.ask p { font-size: 15px; line-height: 1.5; color: rgba(255,255,255,.8); }
+.cert.ask .link { margin-top: auto; align-self: flex-start; color: #fff; }
+@media (max-width: 1000px) { .certs { grid-template-columns: 1fr 1fr; } .cert { min-height: 220px; } }
+@media (max-width: 560px) {
+  .cert { padding: 18px 14px 18px; min-height: 0; }
+  .cert .area { font-size: 11px; padding: 3px 8px; margin-bottom: 18px; }
+  .cert .mk { font-size: 19px; }
+  .cert .full, .cert .type { font-size: 13px; }
+  .cert .type { padding-top: 16px; }
+  .cert .type::before { margin-bottom: 10px; }
+  .cert.ask p { font-size: 14px; }
+  .cert.ask .link { font-size: 14px; margin-top: 16px; }
+}
 @media (max-width: 1000px) { .qc-steps { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .qc-steps { grid-template-columns: 1fr; } }
 .support-row { display: grid; grid-template-columns: 1.2fr repeat(4, 1fr); gap: 16px; margin-top: clamp(64px, 8vw, 112px); align-items: start; }
@@ -96,7 +110,7 @@
     <div class="crumb"><a href="index.html" data-zh="首页">Home</a><span>/</span><span data-zh="工厂与品质">Factory &amp; quality</span></div>
     <div class="head" style="margin-bottom:0">
       <h1 class="h1 rv" data-zh="自有车间，<br>逐批检验。">Our own floor.<br>Every lot inspected.</h1>
-      <p class="lead rv" data-zh="品质从车间开始。以下介绍凯盾的生产车间、配套工序、检验流程以及各项证书的覆盖范围。所有照片均摄于嘉善厂区。">Quality starts on the floor. This page sets out Kaidun's workshops and support shops, our inspection process and the scope of each certificate. Every photo was taken at the Jiashan site.</p>
+      <p class="lead rv" data-zh="品质从车间开始。以下介绍凯盾的生产车间、配套工序、检验流程以及我们持有的证书与审核。所有照片均摄于嘉善厂区。">Quality starts on the floor. This page sets out Kaidun's workshops and support shops, our inspection process and the certificates we hold. Every photo was taken at the Jiashan site.</p>
     </div>
   </div>
 </section>
@@ -204,24 +218,19 @@
 <section class="section" id="certificates">
   <div class="wrap">
     <div class="head rv">
-      <div><span class="kicker" data-zh="证书与审核">Certificates &amp; audits</span><h2 class="h2" data-zh="持证主体与覆盖范围。">Certificate holder and scope.</h2></div>
-      <p class="lead" data-zh="以下证书与审核的持有方均为嘉善凯盾服饰有限公司。证书只覆盖所列范围，询价时我们会提供与您订单对应的最新文件。">All of the following are held by Jiashan Kaidun Garments Co., Ltd. Each one covers only the scope listed. Current copies relevant to your order are provided on enquiry.</p>
+      <div><span class="kicker" data-zh="证书与审核">Certificates &amp; audits</span><h2 class="h2" data-zh="凯盾持有的<br>证书与审核。">Certificates and audits<br>held by Kaidun.</h2></div>
+      <p class="lead" data-zh="以下证书与审核的持有方均为嘉善凯盾服饰有限公司。询价时我们会提供与您订单对应的最新文件。">All of the following are held by Jiashan Kaidun Garments Co., Ltd. Current copies relevant to your order are provided on enquiry.</p>
     </div>
-    <div class="scroll-x rv">
-      <table class="ctable">
-        <thead><tr><th data-zh="项目">Programme</th><th data-zh="类型">Type</th><th data-zh="适用范围">Scope</th></tr></thead>
-        <tbody>
-          <tr><td>amfori BSCI<span class="sub" data-zh="社会责任">Social compliance</span></td><td data-zh="第三方工厂审核报告">Third-party factory audit report</td><td data-zh="嘉善工厂的劳工、健康安全与管理体系。审核报告，并非产品认证。">Labour, health &amp; safety and management systems at the Jiashan site. An audit report, not a product certificate.</td></tr>
-          <tr><td>OEKO-TEX®<span class="sub">Standard 100</span></td><td data-zh="产品认证，Product Class I（婴幼儿级）">Product certificate, Product Class I (baby articles)</td><td data-zh="两张证书，分别覆盖指定的纽扣与扣具，以及指定的绳带、松紧带、印标与织带。">Two certificates: one for named buttons and closures, one for named cords, elastics, printed labels and tapes.</td></tr>
-          <tr><td>GRS<span class="sub" data-zh="全球回收标准">Global Recycled Standard</span></td><td data-zh="范围证书">Scope certificate</td><td data-zh="功能性辅料，指定的再生ABS与再生PET纽扣配方。">Functional accessories: named recycled ABS and recycled PET button formulations.</td></tr>
-          <tr><td>FSC®<span class="sub" data-zh="产销监管链">Chain of custody</span></td><td data-zh="贸易类CoC证书">Trading CoC certificate</td><td data-zh="不干胶标签、吊牌、色卡及彩色纸品（FSC Mix / FSC Recycled）。">Adhesive labels, hangtags, colour cards and coloured paper (FSC Mix / FSC Recycled).</td></tr>
-          <tr><td>Disney FAMA<span class="sub" data-zh="迪士尼工厂与商品授权">Facility and Merchandise Authorization</span></td><td data-zh="品牌工厂授权（FAC-133443）">Brand facility authorization (FAC-133443)</td><td data-zh="嘉善凯盾工厂获授权，为名单上的授权商生产迪士尼品牌商品（含漫威、皮克斯、星球大战）。授权有效期一年，按授权商签发。">The Jiashan Kaidun site is authorized to make Disney-branded products (including Marvel, Pixar and Star Wars) for the licensed vendor named on the authorization. Issued per vendor, valid for up to one year.</td></tr>
-          <tr><td>Intertek TQP<span class="sub" data-zh="全面质量绩效">Total Quality Performance</span></td><td data-zh="工厂评估成就奖">Factory assessment, Achievement Award</td><td data-zh="管理、风险、过程控制、产品测试与监控。工厂评估，并非产品认证。">Management, risk, process control, product testing and monitoring. A facility assessment, not a product certificate.</td></tr>
-          <tr><td>Champion<span class="sub" data-zh="品牌授权">Brand authorisation</span></td><td data-zh="海关知识产权备案授权">Customs IP filing authorisation</td><td data-zh="凯盾作为拉链产品的制造商/出口商。仅限所列产品。">Kaidun as manufacturer / exporter of zippers. Listed products only.</td></tr>
-        </tbody>
-      </table>
+    <div class="certs rv">
+      <div class="cert"><span class="area" data-zh="社会责任">Social compliance</span><b class="mk">amfori BSCI</b><span class="full" data-zh="商界社会责任倡议">Business Social Compliance Initiative</span><span class="type" data-zh="第三方工厂审核">Third-party factory audit</span></div>
+      <div class="cert"><span class="area" data-zh="产品安全">Product safety</span><b class="mk">OEKO-TEX®</b><span class="full">Standard 100</span><span class="type" data-zh="产品认证，Product Class I（婴幼儿级）">Product certificate, Class I (baby articles)</span></div>
+      <div class="cert"><span class="area" data-zh="再生材料">Recycled materials</span><b class="mk">GRS</b><span class="full" data-zh="全球回收标准">Global Recycled Standard</span><span class="type" data-zh="再生成分认证">Recycled-content certificate</span></div>
+      <div class="cert"><span class="area" data-zh="纸品来源">Paper sourcing</span><b class="mk">FSC®</b><span class="full" data-zh="森林管理委员会">Forest Stewardship Council</span><span class="type" data-zh="贸易类产销监管链证书">Trading chain-of-custody certificate</span></div>
+      <div class="cert"><span class="area" data-zh="品牌授权">Brand licensing</span><b class="mk">Disney FAMA</b><span class="full" data-zh="迪士尼工厂与商品授权">Facility and Merchandise Authorization</span><span class="type" data-zh="工厂授权（FAC-133443）">Facility authorization (FAC-133443)</span></div>
+      <div class="cert"><span class="area" data-zh="质量管理">Quality management</span><b class="mk">Intertek TQP</b><span class="full" data-zh="全面质量绩效">Total Quality Performance</span><span class="type" data-zh="工厂评估成就奖">Factory assessment, Achievement Award</span></div>
+      <div class="cert"><span class="area" data-zh="知识产权">Brand IP</span><b class="mk">Champion</b><span class="full" data-zh="品牌授权">Brand authorisation</span><span class="type" data-zh="海关知识产权备案授权">Customs IP filing authorisation</span></div>
+      <div class="cert ask"><span class="area" data-zh="证书文件">Documents</span><p data-zh="证书编号、有效期与原件扫描件可应要求提供，并按您的订单匹配最新版本。">Certificate numbers, validity dates and scanned originals are available on request, matched to your order.</p><a class="link" href="contact.html?interest=compliance" data-zh="索取文件 <span class='arr'>→</span>">Request copies <span class="arr">→</span></a></div>
     </div>
-    <p class="small muted" style="margin-top:18px" data-zh="证书编号、有效期与原件扫描件可应要求提供。">Certificate numbers, validity dates and scanned originals are available on request.</p>
   </div>
 </section>
 
@@ -257,6 +266,6 @@
 </section>
 
 </main>
-<script src="assets/site.js?v=22"></script>
+<script src="assets/site.js?v=23"></script>
 </body>
 </html>
