@@ -1,6 +1,6 @@
 /* ==========================================================================
    Lu-dun Group — website_final
-   Photo-led, plain-spoken B2B system. One family (Archivo) + Noto Sans SC.
+   Photo-led, plain-spoken B2B system. System fonts only (no web font; decided 2026-12-18): Helvetica Neue / PingFang on Mac, Arial / Microsoft YaHei on Windows.
    Group = deep green + paper; Kaidun = green; VISKAI = sand/brass.
    ========================================================================== */
 :root {
@@ -21,7 +21,7 @@
   --sand: #f1eadb;       /* VISKAI */
   --sand-2: #e6dbc4;
 
-  --font: "Archivo", "Helvetica Neue", Arial, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font: "Helvetica Neue", Arial, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
 
   --max: 1360px;
   --gutter: clamp(20px, 4.5vw, 64px);

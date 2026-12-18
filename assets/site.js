@@ -170,7 +170,7 @@
      Every link to one of our own pages gets ?v=BUILD when it is clicked, so a browser that stored an
      older copy of that page (before the server sent no-cache) fetches the new one instead.
      Bump BUILD together with the site.js?v= number in the pages. */
-  var BUILD = '23';
+  var BUILD = '24';
   function stamp(a) {
     var h = a.getAttribute('href');
     if (!h || !/^[a-z0-9_-]+\.html(?:[?#]|$)/i.test(h) || /[?&]v=/.test(h)) return;
